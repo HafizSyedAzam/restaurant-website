@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WomenDress</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#"><img src="./imgs/logo.PNG" alt="WomenDress Logo"
+                        style="border-radius: 50%; width: 60px;"></a>
+            </div>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#blogs">Blogs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button id="loginBtn" class="btn login-btn">Login</button>
+                <button id="registerBtn" class="btn signup-btn">Register</button>
+            </div>
+            <div class="hamburger">
+                <i class="bi bi-list"></i>
+            </div>
+        </div>
+
+        <div class="popup-container" id="popup">
+            <div class="popup-content">
+                <span class="close-btn" id="closePopup">&times;</span>
+
+                <div id="registrationPopup">
+                    <h2>Register</h2>
+                    <form id="registrationForm">
+                        <div class="form-group">
+                            <label for="reg-username">Username:</label>
+                            <input type="text" id="reg-username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-email">Email:</label>
+                            <input type="email" id="reg-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reg-password">Password:</label>
+                            <input type="password" id="reg-password" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+
+                <div id="loginPopup" style="display:none;">
+                    <h2>Login</h2>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="login-username">Username:</label>
+                            <input type="text" id="login-username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password:</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Submit</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <section id="home" class="hero-section">
+        <div class="container" data-aos="fade-up">
+            <h1>Discover Your Style</h1>
+            <p>Modern fashion for the contemporary woman.</p>
+            <button class="btn primary-btn">Shop Now</button>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container" data-aos="fade-in">
+            <h2>About Us</h2>
+            <p>WomenDress is dedicated to bringing you the latest trends and timeless elegance in women's fashion. We
+                believe in empowering women through style.</p>
+            <p>Our curated collection of dresses is designed to make you feel confident and beautiful for any occasion.
+            </p>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 data-aos="fade-up">Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card" data-aos="zoom-in">
+                    <img src="./imgs/OIP (1).webp" alt="Dress 1">
+                    <h3>Elegant Evening Gown</h3>
+                    <p>$120</p>
+                    <button class="btn add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="./imgs/OIP.webp" alt="Dress 2">
+                    <h3>Casual Summer Dress</h3>
+                    <p>$65</p>
+                    <button class="btn add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blogs" class="blogs-section">
+        <div class="container">
+            <h2 data-aos="fade-up">Our Blogs</h2>
+            <div class="blog-cards">
+                <div class="blog-card" data-aos="slide-right">
+                    <h3>5 Must-Have Dresses for Every Wardrobe</h3>
+                    <p>Discover the essential dress styles that every woman should own...</p>
+                    <a href="#" class="read-more">Read More</a>
+                </div>
+                <div class="blog-card" data-aos="slide-left" data-aos-delay="100">
+                    <h3>Fashion Trends: What's Hot This Season</h3>
+                    <p>Stay updated with the latest fashion trends and how to style them...</p>
+                    <a href="#" class="read-more">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container" data-aos="fade-up">
+            <h2>Contact Us</h2>
+            <p>Have questions or need assistance? Reach out to us!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn primary-btn">Send Message</button>
+            </form>
+            <div class="contact-details">
+                <p><i class="fas fa-envelope"></i> info@womendress.com</p>
+                <p><i class="fas fa-phone"></i> +123 456 7890</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 WomenDress. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
